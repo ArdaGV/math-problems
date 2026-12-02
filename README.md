@@ -16,3 +16,4 @@ A collection of mathematics problems across various topics.
 | ID | Title |
 | --- | --- |
 | [PDE-001](problems/pde/PDE-001.md) | Sturm-Liouville Boundary Value Problem and Eigenfunction Expansion |
+| [PDE-002](problems/pde/PDE-002.md) | 1D Wave Equation Initial-Boundary Value Problem |
