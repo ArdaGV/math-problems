@@ -9,6 +9,7 @@ A collection of mathematics problems across various topics.
 | ID | Title |
 | --- | --- |
 | [AA-001](problems/abstract-algebra/AA-001.md) | Reducibility of Degree 2 and 3 Polynomials over a Field |
+| [AA-002](problems/abstract-algebra/AA-002.md) | Every Finite Integral Domain Is a Field |
 
 ### Number Theory
 
