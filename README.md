@@ -4,6 +4,12 @@ A collection of mathematics problems across various topics.
 
 ## Archive
 
+### Abstract Algebra
+
+| ID | Title |
+| --- | --- |
+| [AA-001](problems/abstract-algebra/AA-001.md) | Reducibility of Degree 2 and 3 Polynomials over a Field |
+
 ### Number Theory
 
 | ID | Title |
