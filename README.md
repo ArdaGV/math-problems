@@ -29,3 +29,4 @@ A collection of mathematics problems across various topics.
 | [PDE-004](problems/pde/PDE-004.md) | Nonhomogeneous 1D Wave Equation via Eigenfunction Expansion |
 | [PDE-005](problems/pde/PDE-005.md) | 1D Wave Equation with Neumann Boundary Conditions and Energy Conservation |
 | [PDE-006](problems/pde/PDE-006.md) | 1D Wave Equation on a Finite Interval via d'Alembert's Formula |
+| [PDE-007](problems/pde/PDE-007.md) | 1D Wave Equation with Dirichlet Boundary Conditions and Total Energy |
