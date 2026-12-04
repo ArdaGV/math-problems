@@ -11,6 +11,9 @@ A collection of mathematics problems across various topics.
 | [AA-001](problems/abstract-algebra/AA-001.md) | Reducibility of Degree 2 and 3 Polynomials over a Field |
 | [AA-002](problems/abstract-algebra/AA-002.md) | Every Finite Integral Domain Is a Field |
 | [AA-003](problems/abstract-algebra/AA-003.md) | Irreducibility of x³+x+1 over ℤ₂ and ℤ₃ |
+| [AA-004](problems/abstract-algebra/AA-004.md) | Normal Subgroups with Trivial Intersection and Abelian Quotients |
+| [AA-005](problems/abstract-algebra/AA-005.md) | Maximal Normal Subgroups and Simple Factor Groups |
+| [AA-006](problems/abstract-algebra/AA-006.md) | Ring Homomorphisms from a Field |
 
 ### Number Theory
 
