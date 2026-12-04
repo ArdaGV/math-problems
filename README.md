@@ -28,3 +28,4 @@ A collection of mathematics problems across various topics.
 | [PDE-003](problems/pde/PDE-003.md) | Robin Boundary Value Problem and Eigenfunction Expansion |
 | [PDE-004](problems/pde/PDE-004.md) | Nonhomogeneous 1D Wave Equation via Eigenfunction Expansion |
 | [PDE-005](problems/pde/PDE-005.md) | 1D Wave Equation with Neumann Boundary Conditions and Energy Conservation |
+| [PDE-006](problems/pde/PDE-006.md) | 1D Wave Equation on a Finite Interval via d'Alembert's Formula |
