@@ -36,3 +36,4 @@ A collection of mathematics problems across various topics.
 | [PDE-008](problems/pde/PDE-008.md) | Semi-Infinite 1D Wave Equation via Odd Extension and d'Alembert's Formula |
 | [PDE-009](problems/pde/PDE-009.md) | Shifted Neumann Sturm-Liouville Eigenvalue Problem and Eigenfunction Expansion |
 | [PDE-010](problems/pde/PDE-010.md) | Nonhomogeneous 1D Wave Equation with Time-Dependent Forcing |
+| [PDE-011](problems/pde/PDE-011.md) | Resonant Nonhomogeneous 1D Wave Equation IBVP |
