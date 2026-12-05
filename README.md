@@ -37,3 +37,4 @@ A collection of mathematics problems across various topics.
 | [PDE-009](problems/pde/PDE-009.md) | Shifted Neumann Sturm-Liouville Eigenvalue Problem and Eigenfunction Expansion |
 | [PDE-010](problems/pde/PDE-010.md) | Nonhomogeneous 1D Wave Equation with Time-Dependent Forcing |
 | [PDE-011](problems/pde/PDE-011.md) | Resonant Nonhomogeneous 1D Wave Equation IBVP |
+| [PDE-012](problems/pde/PDE-012.md) | Equivalence of Separation of Variables and d'Alembert's Solution for the 1D Wave Equation |
