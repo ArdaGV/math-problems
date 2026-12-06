@@ -40,3 +40,4 @@ A collection of mathematics problems across various topics.
 | [PDE-012](problems/pde/PDE-012.md) | Equivalence of Separation of Variables and d'Alembert's Solution for the 1D Wave Equation |
 | [PDE-013](problems/pde/PDE-013.md) | 1D Wave Equation with Neumann Boundary Conditions and Cubic Initial Displacement |
 | [PDE-014](problems/pde/PDE-014.md) | Nonhomogeneous 1D Wave Equation with Resonant Forcing and Zero Initial Data |
+| [PDE-015](problems/pde/PDE-015.md) | 1D Wave Equation with Neumann Boundary Conditions via Even Periodic Extension and d'Alembert's Formula |
