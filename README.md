@@ -14,6 +14,8 @@ A collection of mathematics problems across various topics.
 | [AA-004](problems/abstract-algebra/AA-004.md) | Normal Subgroups with Trivial Intersection and Abelian Quotients |
 | [AA-005](problems/abstract-algebra/AA-005.md) | Maximal Normal Subgroups and Simple Factor Groups |
 | [AA-006](problems/abstract-algebra/AA-006.md) | Ring Homomorphisms from a Field |
+| [AA-007](problems/abstract-algebra/AA-007.md) | Zero Divisors, Units, and Cancellation Laws in ℤₙ |
+| [AA-008](problems/abstract-algebra/AA-008.md) | Internal Direct Product of Two Normal Subgroups |
 
 ### Number Theory
 
