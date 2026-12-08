@@ -16,6 +16,7 @@ A collection of mathematics problems across various topics.
 | [AA-006](problems/abstract-algebra/AA-006.md) | Ring Homomorphisms from a Field |
 | [AA-007](problems/abstract-algebra/AA-007.md) | Zero Divisors, Units, and Cancellation Laws in ℤₙ |
 | [AA-008](problems/abstract-algebra/AA-008.md) | Internal Direct Product of Two Normal Subgroups |
+| [AA-009](problems/abstract-algebra/AA-009.md) | Field of Quotients of an Integral Domain |
 
 ### Number Theory
 
