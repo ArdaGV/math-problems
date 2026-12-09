@@ -21,6 +21,7 @@ A collection of mathematics problems across various topics.
 | [AA-011](problems/abstract-algebra/AA-011.md) | Eisenstein's Criterion and Irreducibility of x⁴+1 over ℚ and ℝ |
 | [AA-012](problems/abstract-algebra/AA-012.md) | Maximal Normal Subgroups, Simple Factor Groups, and Aₙ in Sₙ |
 | [AA-013](problems/abstract-algebra/AA-013.md) | Euclid's Lemma for Irreducible Polynomials over a Field |
+| [AA-014](problems/abstract-algebra/AA-014.md) | Quotient of Upper Triangular Invertible 2×2 Matrices by Unitriangular Matrices |
 
 ### Number Theory
 
