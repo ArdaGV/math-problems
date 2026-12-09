@@ -18,6 +18,7 @@ A collection of mathematics problems across various topics.
 | [AA-008](problems/abstract-algebra/AA-008.md) | Internal Direct Product of Two Normal Subgroups |
 | [AA-009](problems/abstract-algebra/AA-009.md) | Field of Quotients of an Integral Domain |
 | [AA-010](problems/abstract-algebra/AA-010.md) | Order of the Image of an Element under a Group Homomorphism |
+| [AA-011](problems/abstract-algebra/AA-011.md) | Eisenstein's Criterion and Irreducibility of x⁴+1 over ℚ and ℝ |
 
 ### Number Theory
 
