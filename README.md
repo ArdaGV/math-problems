@@ -22,6 +22,7 @@ A collection of mathematics problems across various topics.
 | [AA-012](problems/abstract-algebra/AA-012.md) | Maximal Normal Subgroups, Simple Factor Groups, and Aₙ in Sₙ |
 | [AA-013](problems/abstract-algebra/AA-013.md) | Euclid's Lemma for Irreducible Polynomials over a Field |
 | [AA-014](problems/abstract-algebra/AA-014.md) | Quotient of Upper Triangular Invertible 2×2 Matrices by Unitriangular Matrices |
+| [AA-015](problems/abstract-algebra/AA-015.md) | Properties of Ordered Rings and Characteristic Zero Integral Domains |
 
 ### Number Theory
 
