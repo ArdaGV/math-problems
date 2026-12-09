@@ -17,6 +17,7 @@ A collection of mathematics problems across various topics.
 | [AA-007](problems/abstract-algebra/AA-007.md) | Zero Divisors, Units, and Cancellation Laws in ℤₙ |
 | [AA-008](problems/abstract-algebra/AA-008.md) | Internal Direct Product of Two Normal Subgroups |
 | [AA-009](problems/abstract-algebra/AA-009.md) | Field of Quotients of an Integral Domain |
+| [AA-010](problems/abstract-algebra/AA-010.md) | Order of the Image of an Element under a Group Homomorphism |
 
 ### Number Theory
 
