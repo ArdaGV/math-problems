@@ -26,6 +26,7 @@ A collection of mathematics problems across various topics.
 | [AA-016](problems/abstract-algebra/AA-016.md) | Commutator Subgroup and Abelian Quotient Groups |
 | [AA-017](problems/abstract-algebra/AA-017.md) | Frobenius Endomorphism and the Prime Subfield in Characteristic p |
 | [AA-018](problems/abstract-algebra/AA-018.md) | Subgroup Closed Under Products of Complement Elements Has Index 2 |
+| [AA-019](problems/abstract-algebra/AA-019.md) | Finite Subgroups of the Multiplicative Group of a Field Are Cyclic |
 
 ### Number Theory
 
