@@ -30,6 +30,7 @@ A collection of mathematics problems across various topics.
 | [AA-020](problems/abstract-algebra/AA-020.md) | First Isomorphism Theorem for Groups |
 | [AA-021](problems/abstract-algebra/AA-021.md) | Central Subgroups and Cyclic Quotients Imply Abelian Groups |
 | [AA-022](problems/abstract-algebra/AA-022.md) | Maximum Number of Roots of a Polynomial over a Field |
+| [AA-023](problems/abstract-algebra/AA-023.md) | Subgroup Containing All Squares Is Normal with Abelian Quotient |
 
 ### Number Theory
 
