@@ -36,6 +36,7 @@ A collection of mathematics problems across various topics.
 | [AA-026](problems/abstract-algebra/AA-026.md) | Unique Extension of an Ordering to the Field of Quotients |
 | [AA-027](problems/abstract-algebra/AA-027.md) | No Nontrivial Homomorphism from A₄ to ℤ₂ and Nonexistence of a Subgroup of Order 6 |
 | [AA-028](problems/abstract-algebra/AA-028.md) | Well-Definedness of Coset Multiplication and Normal Subgroups |
+| [AA-029](problems/abstract-algebra/AA-029.md) | Unique Factorization of Polynomials over a Field |
 
 ### Number Theory
 
