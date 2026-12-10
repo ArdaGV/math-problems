@@ -31,6 +31,7 @@ A collection of mathematics problems across various topics.
 | [AA-021](problems/abstract-algebra/AA-021.md) | Central Subgroups and Cyclic Quotients Imply Abelian Groups |
 | [AA-022](problems/abstract-algebra/AA-022.md) | Maximum Number of Roots of a Polynomial over a Field |
 | [AA-023](problems/abstract-algebra/AA-023.md) | Subgroup Containing All Squares Is Normal with Abelian Quotient |
+| [AA-024](problems/abstract-algebra/AA-024.md) | Characteristic of an Integral Domain Is Zero or Prime |
 
 ### Number Theory
 
