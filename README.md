@@ -35,6 +35,7 @@ A collection of mathematics problems across various topics.
 | [AA-025](problems/abstract-algebra/AA-025.md) | Index Divisibility for Intersection with a Normal Subgroup |
 | [AA-026](problems/abstract-algebra/AA-026.md) | Unique Extension of an Ordering to the Field of Quotients |
 | [AA-027](problems/abstract-algebra/AA-027.md) | No Nontrivial Homomorphism from A₄ to ℤ₂ and Nonexistence of a Subgroup of Order 6 |
+| [AA-028](problems/abstract-algebra/AA-028.md) | Well-Definedness of Coset Multiplication and Normal Subgroups |
 
 ### Number Theory
 
