@@ -29,6 +29,7 @@ A collection of mathematics problems across various topics.
 | [AA-019](problems/abstract-algebra/AA-019.md) | Finite Subgroups of the Multiplicative Group of a Field Are Cyclic |
 | [AA-020](problems/abstract-algebra/AA-020.md) | First Isomorphism Theorem for Groups |
 | [AA-021](problems/abstract-algebra/AA-021.md) | Central Subgroups and Cyclic Quotients Imply Abelian Groups |
+| [AA-022](problems/abstract-algebra/AA-022.md) | Maximum Number of Roots of a Polynomial over a Field |
 
 ### Number Theory
 
