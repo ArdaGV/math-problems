@@ -34,6 +34,7 @@ A collection of mathematics problems across various topics.
 | [AA-024](problems/abstract-algebra/AA-024.md) | Characteristic of an Integral Domain Is Zero or Prime |
 | [AA-025](problems/abstract-algebra/AA-025.md) | Index Divisibility for Intersection with a Normal Subgroup |
 | [AA-026](problems/abstract-algebra/AA-026.md) | Unique Extension of an Ordering to the Field of Quotients |
+| [AA-027](problems/abstract-algebra/AA-027.md) | No Nontrivial Homomorphism from A₄ to ℤ₂ and Nonexistence of a Subgroup of Order 6 |
 
 ### Number Theory
 
