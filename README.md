@@ -4,7 +4,10 @@ A collection of mathematics problems across various topics.
 
 ## Archive
 
-### Abstract Algebra
+Problems are listed by topic below. Expand a section to view the full list.
+
+<details>
+<summary><strong>Abstract Algebra</strong> (29)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -38,14 +41,20 @@ A collection of mathematics problems across various topics.
 | [AA-028](problems/abstract-algebra/AA-028.md) | Well-Definedness of Coset Multiplication and Normal Subgroups |
 | [AA-029](problems/abstract-algebra/AA-029.md) | Unique Factorization of Polynomials over a Field |
 
-### Number Theory
+</details>
+
+<details>
+<summary><strong>Number Theory</strong> (2)</summary>
 
 | ID | Title |
 | --- | --- |
 | [NT-001](problems/number-theory/NT-001.md) | Greatest Common Divisor of a+b and a²-ab+b² |
 | [NT-002](problems/number-theory/NT-002.md) | Infinitely Many Primes Congruent to 5 Modulo 8 |
 
-### PDE
+</details>
+
+<details>
+<summary><strong>PDE</strong> (15)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -64,3 +73,5 @@ A collection of mathematics problems across various topics.
 | [PDE-013](problems/pde/PDE-013.md) | 1D Wave Equation with Neumann Boundary Conditions and Cubic Initial Displacement |
 | [PDE-014](problems/pde/PDE-014.md) | Nonhomogeneous 1D Wave Equation with Resonant Forcing and Zero Initial Data |
 | [PDE-015](problems/pde/PDE-015.md) | 1D Wave Equation with Neumann Boundary Conditions via Even Periodic Extension and d'Alembert's Formula |
+
+</details>
