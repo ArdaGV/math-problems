@@ -44,12 +44,15 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (2)</summary>
+<summary><strong>Number Theory</strong> (5)</summary>
 
 | ID | Title |
 | --- | --- |
 | [NT-001](problems/number-theory/NT-001.md) | Greatest Common Divisor of a+b and a²-ab+b² |
 | [NT-002](problems/number-theory/NT-002.md) | Infinitely Many Primes Congruent to 5 Modulo 8 |
+| [NT-003](problems/number-theory/NT-003.md) | 3a²-1 Is Never a Perfect Square |
+| [NT-004](problems/number-theory/NT-004.md) | Primality of p ≥ 5 Implies p²+2 Is Composite |
+| [NT-005](problems/number-theory/NT-005.md) | Congruence Modulo n Preserves Greatest Common Divisor with n |
 
 </details>
 
