@@ -44,7 +44,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (5)</summary>
+<summary><strong>Number Theory</strong> (7)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -53,6 +53,8 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-003](problems/number-theory/NT-003.md) | 3a²-1 Is Never a Perfect Square |
 | [NT-004](problems/number-theory/NT-004.md) | Primality of p ≥ 5 Implies p²+2 Is Composite |
 | [NT-005](problems/number-theory/NT-005.md) | Congruence Modulo n Preserves Greatest Common Divisor with n |
+| [NT-006](problems/number-theory/NT-006.md) | Fermat Congruence for Distinct Primes Modulo pq |
+| [NT-007](problems/number-theory/NT-007.md) | Prime Divisors of the Central Binomial Coefficient |
 
 </details>
 
