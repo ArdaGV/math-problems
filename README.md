@@ -44,7 +44,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (7)</summary>
+<summary><strong>Number Theory</strong> (8)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -55,6 +55,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-005](problems/number-theory/NT-005.md) | Congruence Modulo n Preserves Greatest Common Divisor with n |
 | [NT-006](problems/number-theory/NT-006.md) | Fermat Congruence for Distinct Primes Modulo pq |
 | [NT-007](problems/number-theory/NT-007.md) | Prime Divisors of the Central Binomial Coefficient |
+| [NT-008](problems/number-theory/NT-008.md) | Divisibility of a Product Implies Divisibility of the Product of GCDs |
 
 </details>
 
