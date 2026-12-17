@@ -44,7 +44,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (9)</summary>
+<summary><strong>Number Theory</strong> (10)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -57,6 +57,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-007](problems/number-theory/NT-007.md) | Prime Divisors of the Central Binomial Coefficient |
 | [NT-008](problems/number-theory/NT-008.md) | Divisibility of a Product Implies Divisibility of the Product of GCDs |
 | [NT-009](problems/number-theory/NT-009.md) | Representation of Powerful Numbers as a²b³ |
+| [NT-010](problems/number-theory/NT-010.md) | Lifting p-th Power Congruences from Modulo p to Modulo p² |
 
 </details>
 
