@@ -7,7 +7,7 @@ A collection of mathematics problems across various topics.
 Problems are listed by topic below. Expand a section to view the full list.
 
 <details>
-<summary><strong>Abstract Algebra</strong> (29)</summary>
+<summary><strong>Abstract Algebra</strong> (30)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -40,6 +40,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [AA-027](problems/abstract-algebra/AA-027.md) | No Nontrivial Homomorphism from A₄ to ℤ₂ and Nonexistence of a Subgroup of Order 6 |
 | [AA-028](problems/abstract-algebra/AA-028.md) | Well-Definedness of Coset Multiplication and Normal Subgroups |
 | [AA-029](problems/abstract-algebra/AA-029.md) | Unique Factorization of Polynomials over a Field |
+| [AA-030](problems/abstract-algebra/AA-030.md) | Well-Definedness of Coset Multiplication and Ideals in a Ring |
 
 </details>
 
