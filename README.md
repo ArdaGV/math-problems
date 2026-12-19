@@ -64,7 +64,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>PDE</strong> (15)</summary>
+<summary><strong>PDE</strong> (16)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -83,5 +83,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [PDE-013](problems/pde/PDE-013.md) | 1D Wave Equation with Neumann Boundary Conditions and Cubic Initial Displacement |
 | [PDE-014](problems/pde/PDE-014.md) | Nonhomogeneous 1D Wave Equation with Resonant Forcing and Zero Initial Data |
 | [PDE-015](problems/pde/PDE-015.md) | 1D Wave Equation with Neumann Boundary Conditions via Even Periodic Extension and d'Alembert's Formula |
+| [PDE-016](problems/pde/PDE-016.md) | Scaling Symmetry and Fundamental Solution of the 1D Heat Equation |
 
 </details>
