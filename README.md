@@ -64,7 +64,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>PDE</strong> (17)</summary>
+<summary><strong>PDE</strong> (18)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -85,5 +85,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [PDE-015](problems/pde/PDE-015.md) | 1D Wave Equation with Neumann Boundary Conditions via Even Periodic Extension and d'Alembert's Formula |
 | [PDE-016](problems/pde/PDE-016.md) | Scaling Symmetry and Fundamental Solution of the 1D Heat Equation |
 | [PDE-017](problems/pde/PDE-017.md) | 1D Heat Equation Initial-Value Problem via Heat Kernel Convolution |
+| [PDE-018](problems/pde/PDE-018.md) | Exponential Solutions and Superposition for the 1D Heat Equation |
 
 </details>
