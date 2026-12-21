@@ -73,7 +73,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>PDE</strong> (22)</summary>
+<summary><strong>PDE</strong> (23)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -99,5 +99,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [PDE-020](problems/pde/PDE-020.md) | Scaling Symmetry and Self-Similar Solution of a Third-Order Linear PDE |
 | [PDE-021](problems/pde/PDE-021.md) | Scaling Symmetry and Self-Similar Solution of the 1D Wave Equation |
 | [PDE-022](problems/pde/PDE-022.md) | 1D Heat Equation with Dirac Delta Initial Data and Infinite Speed of Propagation |
+| [PDE-023](problems/pde/PDE-023.md) | Advection-Diffusion Equation via Galilean Transformation and Heat Kernel |
 
 </details>
