@@ -73,7 +73,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>PDE</strong> (19)</summary>
+<summary><strong>PDE</strong> (20)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -96,5 +96,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [PDE-017](problems/pde/PDE-017.md) | 1D Heat Equation Initial-Value Problem via Heat Kernel Convolution |
 | [PDE-018](problems/pde/PDE-018.md) | Exponential Solutions and Superposition for the 1D Heat Equation |
 | [PDE-019](problems/pde/PDE-019.md) | Self-Similar Error Function Solution of the 1D Heat Equation |
+| [PDE-020](problems/pde/PDE-020.md) | Scaling Symmetry and Self-Similar Solution of a Third-Order Linear PDE |
 
 </details>
