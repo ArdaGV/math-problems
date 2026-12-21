@@ -46,15 +46,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Analysis</strong> (1)</summary>
-
-| ID | Title |
-| --- | --- |
-| [ANA-001](problems/analysis/ANA-001.md) | Associativity and Differentiation of Convolution in L¹(ℝ) |
-
-</details>
-
-<details>
 <summary><strong>Number Theory</strong> (10)</summary>
 
 | ID | Title |
@@ -73,7 +64,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>PDE</strong> (23)</summary>
+<summary><strong>PDE</strong> (24)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -100,5 +91,6 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [PDE-021](problems/pde/PDE-021.md) | Scaling Symmetry and Self-Similar Solution of the 1D Wave Equation |
 | [PDE-022](problems/pde/PDE-022.md) | 1D Heat Equation with Dirac Delta Initial Data and Infinite Speed of Propagation |
 | [PDE-023](problems/pde/PDE-023.md) | Advection-Diffusion Equation via Galilean Transformation and Heat Kernel |
+| [PDE-024](problems/pde/PDE-024.md) | Associativity and Differentiation of Convolution in L¹(ℝ) |
 
 </details>
