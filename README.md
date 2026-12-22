@@ -46,13 +46,15 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Linear and Nonlinear Waves</strong> (3)</summary>
+<summary><strong>Linear and Nonlinear Waves</strong> (5)</summary>
 
 | ID | Title |
 | --- | --- |
 | [WAV-001](problems/waves/WAV-001.md) | Damped Linearized KdV Equation, Dispersion Relation, and Airy Fundamental Solution |
 | [WAV-002](problems/waves/WAV-002.md) | Viscous Burgers Equation Traveling-Wave Solution and Galilean Invariance |
 | [WAV-003](problems/waves/WAV-003.md) | Inviscid Burgers Equation, Method of Characteristics, and Wave Breaking |
+| [WAV-004](problems/waves/WAV-004.md) | Scaling Symmetry, Cole-Hopf Reduction, and Self-Similar Solution of the Viscous Burgers Equation |
+| [WAV-005](problems/waves/WAV-005.md) | Fourier Transform, Convolution Theorem, and a Nonhomogeneous Second-Order ODE |
 
 </details>
 
