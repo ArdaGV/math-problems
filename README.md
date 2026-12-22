@@ -46,11 +46,12 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Linear and Nonlinear Waves</strong> (1)</summary>
+<summary><strong>Linear and Nonlinear Waves</strong> (2)</summary>
 
 | ID | Title |
 | --- | --- |
 | [WAV-001](problems/waves/WAV-001.md) | Damped Linearized KdV Equation, Dispersion Relation, and Airy Fundamental Solution |
+| [WAV-002](problems/waves/WAV-002.md) | Viscous Burgers Equation Traveling-Wave Solution and Galilean Invariance |
 
 </details>
 
