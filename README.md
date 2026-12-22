@@ -46,6 +46,15 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
+<summary><strong>Linear and Nonlinear Waves</strong> (1)</summary>
+
+| ID | Title |
+| --- | --- |
+| [WAV-001](problems/waves/WAV-001.md) | Damped Linearized KdV Equation, Dispersion Relation, and Airy Fundamental Solution |
+
+</details>
+
+<details>
 <summary><strong>Number Theory</strong> (10)</summary>
 
 | ID | Title |
