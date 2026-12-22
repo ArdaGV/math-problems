@@ -46,7 +46,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Linear and Nonlinear Waves</strong> (6)</summary>
+<summary><strong>Linear and Nonlinear Waves</strong> (7)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -56,6 +56,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [WAV-004](problems/waves/WAV-004.md) | Scaling Symmetry, Cole-Hopf Reduction, and Self-Similar Solution of the Viscous Burgers Equation |
 | [WAV-005](problems/waves/WAV-005.md) | Fourier Transform, Convolution Theorem, and a Nonhomogeneous Second-Order ODE |
 | [WAV-006](problems/waves/WAV-006.md) | Cole-Hopf Transformation and Traveling-Wave Solution of the Viscous Burgers Equation |
+| [WAV-007](problems/waves/WAV-007.md) | Telegrapher's Equation, Dispersion Relation, and Explicit Fundamental Response |
 
 </details>
 
