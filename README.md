@@ -7,7 +7,7 @@ A collection of mathematics problems across various topics.
 Problems are listed by topic below. Expand a section to view the full list.
 
 <details>
-<summary><strong>Abstract Algebra</strong> (32)</summary>
+<summary><strong>Abstract Algebra</strong> (33)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -43,6 +43,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [AA-030](problems/abstract-algebra/AA-030.md) | Well-Definedness of Coset Multiplication and Ideals in a Ring |
 | [AA-031](problems/abstract-algebra/AA-031.md) | Ideals Containing a Unit and Ideals of a Field |
 | [AA-032](problems/abstract-algebra/AA-032.md) | Tower Law for Finite Field Extensions |
+| [AA-033](problems/abstract-algebra/AA-033.md) | Transcendental Elements and Injectivity of the Evaluation Homomorphism |
 
 </details>
 
