@@ -64,7 +64,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (11)</summary>
+<summary><strong>Number Theory</strong> (12)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -79,6 +79,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-009](problems/number-theory/NT-009.md) | Representation of Powerful Numbers as a²b³ |
 | [NT-010](problems/number-theory/NT-010.md) | Lifting p-th Power Congruences from Modulo p to Modulo p² |
 | [NT-011](problems/number-theory/NT-011.md) | Divisibility Property of Euler's Totient Function |
+| [NT-012](problems/number-theory/NT-012.md) | Euler's Totient Function When All Prime Divisors of n Divide m |
 
 </details>
 
