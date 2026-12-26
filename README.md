@@ -64,7 +64,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (13)</summary>
+<summary><strong>Number Theory</strong> (14)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -81,6 +81,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-011](problems/number-theory/NT-011.md) | Divisibility Property of Euler's Totient Function |
 | [NT-012](problems/number-theory/NT-012.md) | Euler's Totient Function When All Prime Divisors of n Divide m |
 | [NT-013](problems/number-theory/NT-013.md) | Multiplicative Order of a Product Modulo n |
+| [NT-014](problems/number-theory/NT-014.md) | Solutions of τ(n) = k and σ(n) = k for Fixed k > 1 |
 
 </details>
 
