@@ -67,7 +67,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (17)</summary>
+<summary><strong>Number Theory</strong> (18)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -88,6 +88,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-015](problems/number-theory/NT-015.md) | Order of a+1 Modulo p When a Has Order 3 |
 | [NT-016](problems/number-theory/NT-016.md) | Fermat-Type Congruence Modulo pq When p-1 Divides q-1 |
 | [NT-017](problems/number-theory/NT-017.md) | Composite Integers Greater Than 4 Divide (n-1)! |
+| [NT-018](problems/number-theory/NT-018.md) | Solving Linear Congruences Modulo a Prime via Fermat's Little Theorem |
 
 </details>
 
