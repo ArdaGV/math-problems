@@ -67,7 +67,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (14)</summary>
+<summary><strong>Number Theory</strong> (17)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -85,6 +85,9 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-012](problems/number-theory/NT-012.md) | Euler's Totient Function When All Prime Divisors of n Divide m |
 | [NT-013](problems/number-theory/NT-013.md) | Multiplicative Order of a Product Modulo n |
 | [NT-014](problems/number-theory/NT-014.md) | Solutions of τ(n) = k and σ(n) = k for Fixed k > 1 |
+| [NT-015](problems/number-theory/NT-015.md) | Order of a+1 Modulo p When a Has Order 3 |
+| [NT-016](problems/number-theory/NT-016.md) | Fermat-Type Congruence Modulo pq When p-1 Divides q-1 |
+| [NT-017](problems/number-theory/NT-017.md) | Composite Integers Greater Than 4 Divide (n-1)! |
 
 </details>
 
