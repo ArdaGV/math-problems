@@ -7,7 +7,7 @@ A collection of mathematics problems across various topics.
 Problems are listed by topic below. Expand a section to view the full list.
 
 <details>
-<summary><strong>Abstract Algebra</strong> (35)</summary>
+<summary><strong>Abstract Algebra</strong> (37)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -46,6 +46,8 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [AA-033](problems/abstract-algebra/AA-033.md) | Transcendental Elements and Injectivity of the Evaluation Homomorphism |
 | [AA-034](problems/abstract-algebra/AA-034.md) | Algebraic Elements Form a Subfield of a Field Extension |
 | [AA-035](problems/abstract-algebra/AA-035.md) | Every Subgroup of Index 2 Is Normal |
+| [AA-036](problems/abstract-algebra/AA-036.md) | Commutativity of a Quotient Ring via Commutators in the Ideal |
+| [AA-037](problems/abstract-algebra/AA-037.md) | Maximal Ideals and Field Quotients of a Commutative Ring with Unity |
 
 </details>
 
