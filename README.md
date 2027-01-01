@@ -67,7 +67,7 @@ Problems are listed by topic below. Expand a section to view the full list.
 </details>
 
 <details>
-<summary><strong>Number Theory</strong> (20)</summary>
+<summary><strong>Number Theory</strong> (22)</summary>
 
 | ID | Title |
 | --- | --- |
@@ -91,6 +91,8 @@ Problems are listed by topic below. Expand a section to view the full list.
 | [NT-018](problems/number-theory/NT-018.md) | Solving Linear Congruences Modulo a Prime via Fermat's Little Theorem |
 | [NT-019](problems/number-theory/NT-019.md) | Primitive Roots Modulo Powers of 5 |
 | [NT-020](problems/number-theory/NT-020.md) | Products of Primitive Roots Modulo an Odd Prime |
+| [NT-021](problems/number-theory/NT-021.md) | Primitive Roots Modulo 10 and Modulo 17 |
+| [NT-022](problems/number-theory/NT-022.md) | Powers of a Primitive Root Modulo n |
 
 </details>
 
